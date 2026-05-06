@@ -1,0 +1,18 @@
+# Maven
+target/
+*.class
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Test artifacts
+screenshots/
+reports/
+logs/*.log
+logs/*.log.gz
+
+# OS
+.DS_Store
+Thumbs.db
